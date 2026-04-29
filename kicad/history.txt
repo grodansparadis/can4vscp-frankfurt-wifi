@@ -1,0 +1,17 @@
+HISTORY
+-------
+260428 - Changed D4 from 1N5822 to 1N5819
+260427 - Added legend for LED's
+260128 - Changed to "rev C" on board and on drawing.
+230424 - Rev C
+230424 - Added scotty diod to USB power input.
+230423 - Added connector for reset button (J9)
+220925 - Added connector and resistor for BUS_OFF LED connector. (J8)
+220923 - Changed Diod connecter to common catode
+220923 - Populated J7 (IO3/IO4/IO5/RX/TX)
+220923 - rxcan moved back to IO10 from IO3
+220923 - Added J7 expansion connector (pairs with J1)
+220920 - J4 moved closer to edge.
+220910 - Rev B started. 
+220910 - rxcan moved from IO10 to IO3
+220916 - txcan routed to Flash pin instead of io8
